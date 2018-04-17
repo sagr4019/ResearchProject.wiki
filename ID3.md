@@ -1,4 +1,11 @@
+
+### General
+
 ID3 builds in the year 1986 used to analyse big data in decision trees. The algorithm tends to overfit, herefor the test data adjusts perfectly without any generalizing deviations. New data with more fexibility would be recognised worse in addition the error rate raised.
+
+***
+
+### Algorithm-Steps
 
 The ID3- Algorithm is fundamental and builds a structure for many other algorithms. Don’t underestimate its effect and performance.
 It is easy to break it down in three essential steps.
@@ -8,3 +15,7 @@ Step 2:
 Apply the junction with the feature. If the results are under the section (1unique value), definitely save the intersection and go back
 Step 3:
 Recursive continuation for this process. Otherwise break down the data corresponding with subsets in context with the attributes. At last repeat these steps for every subset.
+
+***
+
+### Sources
