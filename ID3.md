@@ -3,6 +3,9 @@
 
 ID3 builds in the year 1986 used to analyse big data in decision trees.
 
+
+The ID3 algorithm is used to build decision trees, from a fixed set of data. The result of a decision tree is used to classify future samples of new data.
+
 ***
 ### Pros and cons
 
