@@ -1,9 +1,15 @@
 
 ### General
 
-ID3 builds in the year 1986 used to analyse big data in decision trees. The algorithm tends to overfit, herefor the test data adjusts perfectly without any generalizing deviations. New data with more fexibility would be recognised worse in addition the error rate raised.
+ID3 builds in the year 1986 used to analyse big data in decision trees.
 
 ***
+### Pros and cons
+
+The algorithm tends to overfit, herefor the test data adjusts perfectly without any generalizing deviations. New data with more fexibility would be recognised worse in addition the error rate raised.
+
+***
+
 
 ### Algorithm-Steps
 
