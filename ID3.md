@@ -9,7 +9,7 @@ The ID3 algorithm is used to build decision trees, from a fixed set of data. The
 ***
 ### Pros and cons
 
-The algorithm tends to overfit, herefor the test data adjusts perfectly without any generalizing deviations. New data with more fexibility would be recognised worse in addition the error rate raised.
+The algorithm tends to overfit, therefor the test data adjusts perfectly without any generalizing deviations. New data with more fexibility would be recognised worse in addition the error rate raised.
 
 ***
 
