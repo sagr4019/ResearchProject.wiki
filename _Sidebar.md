@@ -1,5 +1,5 @@
 ### technical terms
-[Entropy](https://github.com/sagr4019/ResearchProject/wiki/Entropy)
-[ID3 Algorithm](https://github.com/sagr4019/ResearchProject/wiki/ID3)
-[Overfitting](https://github.com/sagr4019/ResearchProject/wiki/Overfitting)
-[References](https://github.com/sagr4019/ResearchProject/wiki/Used-references)
+* [Entropy](https://github.com/sagr4019/ResearchProject/wiki/Entropy)
+* [ID3 Algorithm](https://github.com/sagr4019/ResearchProject/wiki/ID3)
+* [Overfitting](https://github.com/sagr4019/ResearchProject/wiki/Overfitting)
+* [References](https://github.com/sagr4019/ResearchProject/wiki/Used-references)
