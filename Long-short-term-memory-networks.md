@@ -13,5 +13,5 @@ LSTM networks contain LSTM layers, which consist of LSTM cells. LSTM cells recei
 * Gated Recurrent Unit (Simplified LSTM layers)
 
 ## Sources
-[Understanding LSTM Networks](http://colah.github.io/posts/2015-08-Understanding-LSTMs/)
-[Long short-term memory](https://en.wikipedia.org/wiki/Long_short-term_memory)
+* [Understanding LSTM Networks](http://colah.github.io/posts/2015-08-Understanding-LSTMs/)
+* [Long short-term memory](https://en.wikipedia.org/wiki/Long_short-term_memory)
