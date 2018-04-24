@@ -23,5 +23,7 @@ Trigrams (n=3) would look like this:
 
 ## References
 https://de.wikipedia.org/wiki/N-Gramm
+
 https://en.wikipedia.org/wiki/N-gram
+
 http://text-analytics101.rxnlp.com/2014/11/what-are-n-grams.html
