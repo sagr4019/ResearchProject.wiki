@@ -1,0 +1,15 @@
+# Logistic regression
+The logistic regression technique comes from the statistics and is used in machine learning. It examines if there exists a correlation between a dependent binary variable and one or more independent variables by computing the probability if the binary variable attains the value 1. A binary variable is characterised by attaining one of two forms, 0 or 1.
+
+
+In short, the logistic regression tries to find the answer to the question "Do the independent variables influence the probability such that the dependent variable will be 1? How strong is the influence?"
+
+## References
+https://www.statisticssolutions.com/what-is-logistic-regression/
+
+https://en.wikipedia.org/wiki/Logistic_regression
+
+http://www.methodenberatung.uzh.ch/de/datenanalyse/zusammenhaenge/lreg.html
+
+https://machinelearningmastery.com/logistic-regression-for-machine-learning/
+
