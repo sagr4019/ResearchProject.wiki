@@ -3,7 +3,7 @@
 * [ID3 Algorithm](https://github.com/sagr4019/ResearchProject/wiki/ID3)
 * [Overfitting](https://github.com/sagr4019/ResearchProject/wiki/Overfitting)
 * [Min pooling](https://github.com/sagr4019/ResearchProject/wiki/Min-pooling)
-* [[Long short-term memory networks (LSTM)](https://github.com/sagr4019/ResearchProject/wiki/Long-short-term-memory-networks)
+* [Long short-term memory networks (LSTM)](https://github.com/sagr4019/ResearchProject/wiki/Long-short-term-memory-networks)
 
 ***
 
