@@ -16,3 +16,4 @@ http://www.methodenberatung.uzh.ch/de/datenanalyse/zusammenhaenge/lreg.html
 
 https://machinelearningmastery.com/logistic-regression-for-machine-learning/
 
+https://www.inwt-statistics.de/blog-artikel-lesen/Logistische_Regression.html
