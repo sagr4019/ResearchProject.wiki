@@ -4,6 +4,9 @@ The logistic regression technique comes from the statistics and is used in machi
 
 In short, the logistic regression tries to find the answer to the question "Do the independent variables influence the probability such that the dependent variable will be 1? How strong is the influence?"
 
+One possible question could be "Do body weight, calorie intake, fat intake, and age have an influence on the probability of having a heart attack (yes vs. no)?".
+
+
 ## References
 https://www.statisticssolutions.com/what-is-logistic-regression/
 
