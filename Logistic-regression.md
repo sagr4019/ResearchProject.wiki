@@ -6,6 +6,7 @@ In short, the logistic regression tries to find the answer to the question "Do t
 
 One possible question could be "Do body weight, calorie intake, fat intake, and age have an influence on the probability of having a heart attack (yes vs. no)?".
 
+The logistic regression is a bit different from the linear regression. At linear regression, the dependent variable is metrical (numeric values) whereas at logistic regression, the dependent variable is binary.
 
 ## References
 https://www.statisticssolutions.com/what-is-logistic-regression/
