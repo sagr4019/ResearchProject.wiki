@@ -1,5 +1,40 @@
 ### multilayer perceptron
 ***
+A multilayer perceptron is used to create a predictive model. The multilayer perceptron is build of several units or nodes, which are divided into layers. 
+
+
+We speak of input neurons hidden neurons to output neurons.
+The input neurons receive the data and the output neurons delivers the results. 
+
+
+### Construction:
+
+***
+
+The MLP is also referred as a feed-forward network. This network is divided into layers. These layers consist of nodes, but each node of a previous layer is connected to each node of the subsequent layer. While calculating with such a network no layer can be skipped. 
+
+
+### Calculation:
+
+***
+
+Those nodes have influence through the weighting while calculation.
+Input Ii and output ai of a neuron i: 
+Pic
+Weight change using the partially derived error function:
+Pic
+ 
+(η is the learning rate) 
+Pic
+
+with if i in the output layer if i is in hidden layer * For Hidden Layers neurons, the weighting is determined by the Error of the neurons k changed the next shift. 
+
+
+### In general:
+
+***
+
+ The MLP can solve the XOR problem by its multi-layered nature, which single-layer networks can not. The hidden neurons play the most important role. Each feature can work with non-linear networks, approximated with a hidden layer.
 
 
 
