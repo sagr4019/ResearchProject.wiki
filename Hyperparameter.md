@@ -7,7 +7,7 @@ They occur in many places like regularization (e. g. lasso regression), preproce
 A huge topic related to hyperparameters is hyperparameter optimization. The goal is to find the optimal set of hyperparameters to improve the performance of learning.
 
 
-A methods used at hyperparameter optimization is called **grid search**. It uses a set of configuration variables for each hyperparameter (subsets) and tries to find the model with the slightest error at the validation data set.
+A methods used at hyperparameter optimization is called **grid search**. It uses a set of parameters, trains the model for all parameter combinations and tries to find the model with the slightest error at the validation data set.
 A disadvantage is that the number of evaluations grows exponentially with the number of hyperparameters, which could result in high computation time.
 
 ## References
