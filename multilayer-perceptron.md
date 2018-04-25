@@ -19,7 +19,7 @@ The MLP is also referred as a feed-forward network. This network is divided into
 ***
 
 Those nodes have influence through the weighting while calculation.
-Input _Ii _and output ai of a neuron _i_: 
+Input _Ii_ and output ai of a neuron _i_: 
 ![Berechnung](http://fs1.directupload.net/images/180425/48xxuz8b.png)
 
 ***
