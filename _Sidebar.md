@@ -12,6 +12,9 @@
 * [Feature Engineering](https://github.com/sagr4019/ResearchProject/wiki/Feature-Engineering)
 
 * [Sequence-Embedding](https://github.com/sagr4019/ResearchProject/wiki/sequence-embedding)
+
+* [Multilayer-Perceptron](https://github.com/sagr4019/ResearchProject/wiki/multilayer-perceptron)
+
 ***
 
 ### Used whitepapers
