@@ -6,6 +6,7 @@ A multilayer perceptron is used to create a predictive model. The multilayer per
 We speak of input neurons hidden neurons to output neurons.
 The input neurons receive the data and the output neurons delivers the results. 
 
+![Bild](http://fs5.directupload.net/images/180425/wow3mj57.png)
 
 ### Construction:
 
