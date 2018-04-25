@@ -5,6 +5,8 @@ N-grams take part in text processing. Texts get splitted into fragments (e. g. w
 * n=1 is called "unigrams" 
 * n=2 is called "bigrams" 
 * n=3 is called "trigrams" 
+* n=4, n=5, ...  are usually called four-grams, five-grams, ...
+
 
 
 E. g. given a sentence "To be or not to be.".
