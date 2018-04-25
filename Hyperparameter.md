@@ -11,3 +11,8 @@ A methods used at hyperparameter optimization is called **grid search**. It uses
 A disadvantage is that the number of evaluations grows exponentially with the number of hyperparameters, which could result in high computation time.
 
 ## References
+https://cloud.google.com/ml-engine/docs/hyperparameter-tuning-overview?hl=de
+https://en.wikipedia.org/wiki/Hyperparameter_(machine_learning)
+https://en.wikipedia.org/wiki/Hyperparameter_optimization
+https://machinelearningmastery.com/difference-between-a-parameter-and-a-hyperparameter/
+https://www.uni-hildesheim.de/media/fb4/betriebswirtschaft/Kooperationen/IHK/Treffen_37/20170620_Schilling.pdf
