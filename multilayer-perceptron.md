@@ -20,7 +20,7 @@ The MLP is also referred as a feed-forward network. This network is divided into
 
 Those nodes have influence through the weighting while calculation.
 Input Ii and output ai of a neuron i: 
-![Berechnung](http://www.directupload.net/file/d/5068/48xxuz8b_png.htm)
+![Berechnung][URL=http://www.directupload.net/file/d/5068/48xxuz8b_png.htm][IMG]http://fs1.directupload.net/images/180425/temp/48xxuz8b.png[/IMG][/URL]
 Weight change using the partially derived error function:
 Pic
  
