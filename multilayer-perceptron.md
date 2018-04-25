@@ -19,15 +19,24 @@ The MLP is also referred as a feed-forward network. This network is divided into
 ***
 
 Those nodes have influence through the weighting while calculation.
-Input Ii and output ai of a neuron i: 
-![Berechnung](URL=http://www.directupload.net/file/d/5068/48xxuz8b_png.htm)
-Weight change using the partially derived error function:
-Pic
- 
-(η is the learning rate) 
-Pic
+Input _Ii _and output ai of a neuron _i_: 
+![Berechnung](http://fs1.directupload.net/images/180425/48xxuz8b.png)
 
-with if i in the output layer if i is in hidden layer * For Hidden Layers neurons, the weighting is determined by the Error of the neurons k changed the next shift. 
+***
+
+Weight change using the partially derived error function:
+
+![Berechnung](http://fs5.directupload.net/images/180425/q5kcnuwv.png)
+
+
+***
+
+(η is the learning rate) 
+![Berechnung](http://fs1.directupload.net/images/180425/7xtnljq5.png)
+
+***
+
+with if _i_ in the output layer if _i _is in hidden layer * For Hidden Layers neurons, the weighting is determined by the Error of the neurons _k_ changed the next shift. 
 
 
 ### In general:
