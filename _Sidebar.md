@@ -15,6 +15,9 @@
 
 * [Multilayer-Perceptron](https://github.com/sagr4019/ResearchProject/wiki/multilayer-perceptron)
 
+* [Recurrent-neural-network](https://github.com/sagr4019/ResearchProject/wiki/Recurrent-neural-network)
+
+
 ***
 
 ### Used whitepapers
