@@ -17,6 +17,8 @@
 
 * [Recurrent-neural-network](https://github.com/sagr4019/ResearchProject/wiki/Recurrent-neural-network)
 
+* [Stochastic gradient descent](https://github.com/sagr4019/ResearchProject/wiki/Stochastic-Gradient-Descent)
+
 
 ***
 
