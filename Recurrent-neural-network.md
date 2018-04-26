@@ -1,3 +1,6 @@
+# General
+
+***
 
 Recurrent neural network differs from the feedforward networks in the connections of neurons. In an RNN, it is possible that the neurons are connected to other neurons of the view. In addition, it is also possible that connections are switched to a layer in front of it. This connection data is often necessary when data is dependent on temporal factors.
 
