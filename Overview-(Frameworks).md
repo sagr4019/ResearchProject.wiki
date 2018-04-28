@@ -12,3 +12,4 @@
 
 ## Multiple Languages
 * Microsoft Cognitive Toolkit [(Website)](https://www.microsoft.com/en-us/cognitive-toolkit/)
+* Caffe2 [(Website)](https://caffe2.ai/)
