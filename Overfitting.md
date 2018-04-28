@@ -24,7 +24,10 @@ Training is stopped before overfitting starts (once the performance has stopped 
 
 
 ### Regularization 
-Regularization is a (mathematical) technique to avoid overfitting within our model. It adds a penalty to the model to handle with high complexity and increases the generalization of the model. The penalty has the most impact for high regression coefficients or if there are many coefficients that are not null. Regularization Methods:  
+Regularization is a (mathematical) technique to avoid overfitting within our model. It adds a penalty to the model to 
+handle with high complexity and increases the generalization of the model. 
+
+Regularization Methods:  
 
 The mean-squared error cost function is used along the examples:  
 ![selection_218](https://user-images.githubusercontent.com/30792417/38832879-70e2634c-41b3-11e8-9ddf-3f40ae96b7f0.png)
