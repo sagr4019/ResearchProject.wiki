@@ -21,8 +21,6 @@ Offers information how well the generalization on independent data works (effect
 ### Early Stopping
 Training is stopped before overfitting starts (once the performance has stopped improving on a validation set)
 
-### Pruning
-Used to optimize, simplify and shorten decision trees.
 
 
 ### Regularization 
