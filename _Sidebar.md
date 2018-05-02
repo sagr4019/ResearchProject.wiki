@@ -1,3 +1,6 @@
+### Neural networks
+* [Basic research resources](https://github.com/sagr4019/ResearchProject/wiki/Basic-research-sources)
+
 ### Technical terms
 * [Entropy](https://github.com/sagr4019/ResearchProject/wiki/Entropy)
 
