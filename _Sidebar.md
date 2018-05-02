@@ -19,6 +19,7 @@
 
 * [Stochastic gradient descent](https://github.com/sagr4019/ResearchProject/wiki/Stochastic-Gradient-Descent)
 
+* [Convolutional kernel](https://github.com/sagr4019/ResearchProject/wiki/Convolutional-kernel)
 
 ***
 
