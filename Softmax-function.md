@@ -6,6 +6,7 @@ It takes a K-dimensional vector z of arbitrary real values as input, "squash" th
 
 
 ## In neuronal networks
+The softmax function is often used in the final layer of a neural network. 
 
 
 # References
