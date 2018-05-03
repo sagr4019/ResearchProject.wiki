@@ -26,6 +26,8 @@
 
 * [Convolutional kernel](https://github.com/sagr4019/ResearchProject/wiki/Convolutional-kernel)
 
+* [Convolutional Neural Network](https://github.com/sagr4019/ResearchProject/wiki/Convolutional-neural-network)
+
 ***
 
 ### Neural network frameworks
