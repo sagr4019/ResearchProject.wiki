@@ -1,4 +1,4 @@
-#Deep Neural Networks
+# #Deep Neural Networks
 
 There is no officially definition of Deep Neural Networks, they are commonly known as a Feedforward Networks with many hidden layers. We say a neural network is "deep" if it consist many hidden layers.
 ---
