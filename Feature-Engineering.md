@@ -46,6 +46,7 @@ each observation is depicted by a row and each feature by a column, which will h
 ### Feature Extraction: 
 Is the automatic construction of new features from raw data
 Some observations are far too voluminous in their raw state to be modeled by predictive modeling algorithms directly.
+for more information see [FeatureExtractionUsingConvolution](http://ufldl.stanford.edu/tutorial/supervised/FeatureExtractionUsingConvolution/)
 
 Common examples include image, audio, and textual data, 
 but could just as easily include tabular data with millions of attributes.
