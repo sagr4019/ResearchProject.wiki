@@ -28,6 +28,8 @@
 
 * [Convolutional Neural Network](https://github.com/sagr4019/ResearchProject/wiki/Convolutional-neural-network)
 
+* [Deep Neural Network](https://github.com/sagr4019/ResearchProject/wiki/Deep-Neural-Network)
+
 ***
 
 ### Neural network frameworks
