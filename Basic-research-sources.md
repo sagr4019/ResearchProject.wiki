@@ -22,5 +22,5 @@
 
 * _(English)_ Martin T Hagan / Howard B Demuth. **Neural Network Design (2nd Edition)**. Martin Hagan. 2014. [Official site, free ebook available](http://hagan.okstate.edu/nnd.html)
 
-* _(English)_ Jain, Brijnesh Johannes. **Structural Neural Learning Machines**. Martin Hagan. 2014. [Official site, free ebook available](https://depositonce.tu-berlin.de/handle/11303/1654)
+* _(English)_ Jain, Brijnesh Johannes. **Structural Neural Learning Machines**.(https://depositonce.tu-berlin.de/handle/11303/1654)
 
