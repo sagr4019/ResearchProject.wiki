@@ -1,0 +1,24 @@
+### General
+
+***
+
+
+A Boltzmann machine is a stochastic artificial neural network developed by Geoffrey Hinton and Terrence J. Sejnowski in 1985. The name of these networks of the method of Bolzmann distribution, which is known from the statics. With the neural networks of this kind a restriction, also called restrictions, is important to simplify the learning process. The Bolzmann machine is based on the Hopfield network and is defined by an energy level.
+
+The Hopfield networks only accept binary values ​​and can be analyzed stochastically.
+
+
+***
+
+### Operation
+
+The calculation is like other neural networks, where the state of the neurons can only be 0 or 1 and the restrictions apply that no neuron may be connected to itself and all connections are symmetrical. This means that the weights can be represented in the form of a symmetrical matrix.
+
+***
+
+
+### Restricted Boltzmann Maschine
+
+The properties of RBMs are that the visible and invisible neurons are not connected within the layer, but are completely connected to the other layer.
+
+Netflix uses an RBM for collaborative filtering. Thus, the user behavior is analyzed by this network and proposed certain films and series. In doing so, the interests of individuals are taken into account. This type of filter can also be used in other analyzes for data mining.
