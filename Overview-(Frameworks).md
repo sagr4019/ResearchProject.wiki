@@ -20,7 +20,7 @@
 
 ## CUDA
 * cuDNN [(Website)](https://developer.nvidia.com/cudnn)
-
+* Caffe2 [(Website)](https://developer.nvidia.com/deep-learning-frameworks)
 
 ## Multiple Languages
 * Microsoft Cognitive Toolkit [(Website)](https://www.microsoft.com/en-us/cognitive-toolkit/)
