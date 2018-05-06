@@ -11,6 +11,7 @@
 
 * _(German)_ [Ein kleiner Überblick über Neuronale Netze](http://www.dkriesel.com/_media/science/neuronalenetze-de-zeta2-2col-dkrieselcom.pdf)
 
+* _(German)_ [ Neuronale Netze](https://www.uibk.ac.at/psychologie/mitarbeiter/leidlmair/neuronale_netze.pdf)
 
 ## Books
 
