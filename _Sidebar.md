@@ -30,6 +30,8 @@
 
 * [Deep Neural Network](https://github.com/sagr4019/ResearchProject/wiki/Deep-Neural-Network)
 
+* [Bolzmann-Machine](https://github.com/sagr4019/ResearchProject/wiki/Bolzmann-Machine)
+
 ***
 
 ### Neural network frameworks
