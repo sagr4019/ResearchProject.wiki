@@ -32,6 +32,10 @@
 
 * [Bolzmann-Machine](https://github.com/sagr4019/ResearchProject/wiki/Bolzmann-Machine)
 
+* [Sliding in the Context of NN](https://github.com/sagr4019/ResearchProject/wiki/Sliding)
+
+
+
 ***
 
 ### Neural network frameworks
