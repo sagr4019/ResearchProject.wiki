@@ -34,6 +34,7 @@
 
 * [Sliding in the Context of NN](https://github.com/sagr4019/ResearchProject/wiki/Sliding)
 
+* [Dynamic pooling](https://github.com/sagr4019/ResearchProject/wiki/Dynamic-pooling)
 
 
 ***
