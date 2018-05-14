@@ -2,6 +2,7 @@
 
 [Hyperparameters](https://github.com/sagr4019/ResearchProject/wiki/General-Terminology#hyperparameters)
 
+[Euclidean distance](https://github.com/sagr4019/ResearchProject/wiki/General-Terminology#euclidean-distance)
 
 ***
 
