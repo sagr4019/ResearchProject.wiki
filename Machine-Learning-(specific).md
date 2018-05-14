@@ -1,7 +1,4 @@
 # Machine Learning (specific)
-This article summarises machine learning specific issues.
-
-***
 
 [Logistic regression](https://github.com/sagr4019/ResearchProject/wiki/Machine-Learning-(specific)#logistic-regression): Used for classification of data.
 
