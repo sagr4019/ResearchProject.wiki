@@ -3,6 +3,7 @@ This article summarises machine learning specific issues.
 
 ***
 
+[Logistic regression](https://github.com/sagr4019/ResearchProject/wiki/Machine-Learning-(specific)#logistic-regression): Used for classification of data,
 
 
 ***
@@ -15,7 +16,7 @@ In short, the logistic regression tries to find the answer to the question "Do t
 
 One possible question could be "Do body weight, calorie intake, fat intake, and age have an influence on the probability of having a heart attack (yes vs. no)?".
 
-The logistic regression is a bit different from the linear regression. At linear regression, the dependent variable is metrical (numeric values) whereas at logistic regression, the dependent variable is binary
+The logistic regression is a bit different from the linear regression. At linear regression, the dependent variable is metrical (numeric values) whereas at logistic regression, the dependent variable is binary.
 
 Difference between regression and classification:
 Regression should predict steady values (temperature of a machine), whereas classification should distinguish classes (machine overheats or machine does not overheat). It is a bit confusing that linear regression is a regression algorithm whereas logistic regression is a classification algorithm.
