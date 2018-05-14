@@ -8,6 +8,8 @@
 
 * [Text Processing](https://github.com/sagr4019/ResearchProject/wiki/Text-Processing)
 
+* [Machine Learning (specific)](https://github.com/sagr4019/ResearchProject/wiki/Machine-Learning-(specific))
+
 * [Entropy](https://github.com/sagr4019/ResearchProject/wiki/Entropy)
 
 * [ID3 Algorithm](https://github.com/sagr4019/ResearchProject/wiki/ID3)
