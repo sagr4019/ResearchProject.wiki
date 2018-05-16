@@ -4,10 +4,10 @@
 Both, supervised and unsupervised learning, are part of machine learning.
 
 ## Supervised learning
-Supervised learning is a method for machine learning, which uses labeled data (i.e. For every entry in our dataset there is an input **and** an output value). The advantage of the supervised learning is, that the machine learns a model with our dataset and a training. Typically problems the supervised learning have are "classification" and "regression".
+Supervised learning is a method for machine learning, which uses labeled data (i.e. For every entry in our dataset there is an input **and** an output value). The advantage of the supervised learning is, that the machine learns a model with our dataset and a training. Typical tasks we can solve with supervised learning are "classification"- and "regression"-problems.
 
 ### Regression
-Meant is that there are properties that describes data in a dataset and influences the output value. E.g. the value of a share or houseprices in a certain area. Here we can use "linear regression".
+Meant is that there are properties that describes data in a dataset and influences the output value. E.g. the value of a share or houseprices in a certain area. Another example is to get informations about a person and get the age (can walk -> older than x...). Here we can use "linear regression".
 
 ### Classification
 In classification we want to sort our data in given categories. For example we want to classificate an e-mail as Spam or not, with some describing variables. For classification we can use [Logistic regression](https://github.com/sagr4019/ResearchProject/wiki/Logistic-regression).
