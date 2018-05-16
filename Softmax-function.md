@@ -8,7 +8,7 @@ It takes a K-dimensional vector z of arbitrary real values as input, "squash" th
 ![Softmax function](https://wikimedia.org/api/rest_v1/media/math/render/svg/e348290cf48ddbb6e9a6ef4e39363568b67c09d3) for j = 1, ... , K
 
 ## Example
-Let's take an Input of `[1, 2, 3, 4, 1, 2, 3]`. The fourth value (`4`) ist the largest. The softmax-function "squash" them into an output where all entries add up to 1 and highlight the largest values. The **rounded **result is: `[0.024, 0.064, 0.175, 0.475, 0.024, 0.064, 0.175]`.
+Let's take an Input of `[1, 2, 3, 4, 1, 2, 3]`. The fourth value (`4`) ist the largest and has the highest weight. The softmax-function "squash" them into an output where all entries add up to 1 and highlight the largest values. The **rounded **result is: `[0.024, 0.064, 0.175, 0.475, 0.024, 0.064, 0.175]`.
 
 
 ## In neuronal networks
