@@ -6,6 +6,8 @@
 ### Technical terms
 * [General Terminology](https://github.com/sagr4019/ResearchProject/wiki/General-Terminology)
 
+* [Neural network types](https://github.com/sagr4019/ResearchProject/wiki/Neural-network-types)
+
 * [Text Processing](https://github.com/sagr4019/ResearchProject/wiki/Text-Processing)
 
 * [Machine Learning (specific)](https://github.com/sagr4019/ResearchProject/wiki/Machine-Learning-(specific))
