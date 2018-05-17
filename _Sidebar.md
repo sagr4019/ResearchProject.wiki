@@ -16,8 +16,6 @@
 
 * [Overfitting](https://github.com/sagr4019/ResearchProject/wiki/Overfitting)
 
-* [Min pooling](https://github.com/sagr4019/ResearchProject/wiki/Min-pooling)
-
 * [Long short-term memory networks (LSTM)](https://github.com/sagr4019/ResearchProject/wiki/Long-short-term-memory-networks)
 
 * [Feature Engineering](https://github.com/sagr4019/ResearchProject/wiki/Feature-Engineering)
@@ -40,7 +38,7 @@
 
 * [Sliding in the Context of NN](https://github.com/sagr4019/ResearchProject/wiki/Sliding)
 
-* [Dynamic pooling](https://github.com/sagr4019/ResearchProject/wiki/Dynamic-pooling)
+* [Pooling](https://github.com/sagr4019/ResearchProject/wiki/Pooling)
 
 
 ***
