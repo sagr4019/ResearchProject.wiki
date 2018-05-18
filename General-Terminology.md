@@ -1,5 +1,3 @@
-# General Terminology
-
 [Hyperparameters](https://github.com/sagr4019/ResearchProject/wiki/General-Terminology#hyperparameters): Configuration variables, not learned from data.
 
 [Euclidean distance](https://github.com/sagr4019/ResearchProject/wiki/General-Terminology#euclidean-distance): Distance between two points. 
