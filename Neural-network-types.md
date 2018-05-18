@@ -1,5 +1,3 @@
-# Neural network types
-
 This article collects differen types of neural networks:
 
 * [Multilayer-Perceptron](https://github.com/sagr4019/ResearchProject/wiki/multilayer-perceptron)
