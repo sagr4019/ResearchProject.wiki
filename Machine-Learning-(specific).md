@@ -1,5 +1,3 @@
-# Machine Learning (specific)
-
 [Logistic regression](https://github.com/sagr4019/ResearchProject/wiki/Machine-Learning-(specific)#logistic-regression): Used for classification of data.
 
 
