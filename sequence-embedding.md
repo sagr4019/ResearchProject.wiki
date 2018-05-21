@@ -11,5 +11,5 @@ In this context, I assume that sequential embedding refers to the continuous and
 ### references:
 
 ***
-[Sequences of Embedded Intervals (https://www.researchgate.net/publication/225245149_Computing_on_Sequences_of_Embedded_Intervals);
+[Sequences of Embedded Intervals (https://www.researchgate.net/publication/225245149_Computing_on_Sequences_of_Embedded_Intervals) ;
 [Word Embedding](https://machinelearningmastery.com/use-word-embedding-layers-deep-learning-keras/)
