@@ -30,6 +30,14 @@ E.g. we have a dataset and each data in this has 50.000 attributes (way too many
 One example is the "Principal component analysis".
 
 ## Unsupervised vs. supervised learning
+In the following graphic we show the given real life examples for supervised and unsupervised learning, based on the given typical tasks for the learning type [Classification & Regression for Supervised learning and Clustering (also known as Cluster Analysis) for Unsupervised learning]
+
+![DEEP GENERATIVE MODELS FOR SYNTHETIC RETINAL IMAGE GENERATION - Scientific Figure on ResearchGate. Available from: https://www.researchgate.net/Examples-of-real-life-problems-in-the-context-of-supervised-and-unsupervised-learning_fig8_319093376 [accessed 21 May, 2018]](https://www.researchgate.net/profile/Sinan_Kaplan2/publication/319093376/figure/fig8/AS:526859928834054@1502624603775/Examples-of-real-life-problems-in-the-context-of-supervised-and-unsupervised-learning.ppm)
+
+> DEEP GENERATIVE MODELS FOR SYNTHETIC RETINAL IMAGE GENERATION - Scientific Figure on ResearchGate. Available from: https://www.researchgate.net/Examples-of-real-life-problems-in-the-context-of-supervised-and-unsupervised-learning_fig8_319093376 [accessed 21 May, 2018]
+
+
+
 One final example with an usecase for unsupervised and supervised learning.
 
 Let's take Netflix as our dataset.
