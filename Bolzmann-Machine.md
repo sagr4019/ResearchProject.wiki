@@ -22,3 +22,11 @@ The calculation is like other neural networks, where the state of the neurons ca
 The properties of RBMs are that the visible and invisible neurons are not connected within the layer, but are completely connected to the other layer.
 
 Netflix uses an RBM for collaborative filtering. Thus, the user behavior is analyzed by this network and proposed certain films and series. In doing so, the interests of individuals are taken into account. This type of filter can also be used in other analyzes for data mining.
+
+### References:
+
+***
+
+[Bolzmann Wikipedia](https://en.wikipedia.org/wiki/Boltzmann_machine)
+[Spektrum](https://www.spektrum.de/lexikon/neurowissenschaft/boltzmann-maschine/1631)
+[FH Regensburg](http://fbim.fh-regensburg.de/~saj39122/vhb/NN-Script/script/gen/k020705.html)
