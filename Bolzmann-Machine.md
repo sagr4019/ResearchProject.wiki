@@ -30,3 +30,4 @@ Netflix uses an RBM for collaborative filtering. Thus, the user behavior is anal
 [Bolzmann Wikipedia](https://en.wikipedia.org/wiki/Boltzmann_machine)
 [Spektrum](https://www.spektrum.de/lexikon/neurowissenschaft/boltzmann-maschine/1631)
 [FH Regensburg](http://fbim.fh-regensburg.de/~saj39122/vhb/NN-Script/script/gen/k020705.html)
+[Netflix Filter](http://www.cs.toronto.edu/~fritz/absps/netflix.pdf)
