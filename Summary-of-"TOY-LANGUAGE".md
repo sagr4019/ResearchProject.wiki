@@ -5,7 +5,7 @@
 The paper clarifies the question of whether a static analyzer can learn from data using deep learning. There is no elaborate definition of "feature engineering". Individual neural networks are tested for efficiency. The LSTM network has the best success rate. It also shows how such a tool can find errors for the programmer.
 Also it should be shown that not only feature engineering leads to success, but deep learning in neural networks.
 
-### What does the programming languages ​​do or what is analyzed?
+### What does the programming languages ​​do and what is analyzed?
 ***
 
 It should be checked if program variables are defined before they are in use.
