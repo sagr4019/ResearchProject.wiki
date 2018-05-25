@@ -3,7 +3,8 @@
 ***
 
 
-A Boltzmann machine is a stochastic artificial neural network developed by Geoffrey Hinton and Terrence J. Sejnowski in 1985. The name of these networks of the method of Bolzmann distribution, which is known from the statics. With the neural networks of this kind a restriction, also called restrictions, is important to simplify the learning process. The Bolzmann machine is based on the Hopfield network and is defined by an energy level.
+A Boltzmann machine is a stochastic artificial neural network developed by Geoffrey Hinton and Terrence J. Sejnowski in 1985. The name of these networks of the method of Bolzmann distribution, which is known from the statics. 
+In the neural networks of this kind with different limitations, also called restrictions, the learning process can be simplified by certain settings. The Bolzmann machine is based on the Hopfield network and is defined by an energy level.
 
 The Hopfield networks only accept binary values ​​and can be analyzed stochastically.
 
