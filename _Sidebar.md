@@ -38,7 +38,7 @@
 
 * [Bolzmann-Machine](https://github.com/sagr4019/ResearchProject/wiki/Bolzmann-Machine)
 
-* [Sliding in the Context of NN](https://github.com/sagr4019/ResearchProject/wiki/Sliding)
+* [Sliding in CNN](https://github.com/sagr4019/ResearchProject/wiki/Sliding)
 
 * [Pooling](https://github.com/sagr4019/ResearchProject/wiki/Pooling)
 
