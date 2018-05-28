@@ -7,7 +7,6 @@ Often there are three subpictures (red, green and blue channel) of the original 
 
 ![Sliding Movment](http://fs1.directupload.net/images/180528/m5djvfwd.png)
 
-![Cow Boy](http://fs5.directupload.net/images/180528/j2jflzz4.png)
 
 ### Sliding-Windows
 ***
