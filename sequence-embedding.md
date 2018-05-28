@@ -2,10 +2,12 @@
 
 ***
 
+One approach to representing programming code and programs is "sequential embedding". In neural networks, data are realized in vectors or matrices. Program code is therefore stored as a "string" in a matrix. In order not to reserve the memory unnecessarily, it is attempted to select the vector / template size such that each field is filled with parts of program code.
 
-The text speaks of sequential embedding in the context of sequential learning methods. Those methods become managed, while processing more data which declared if the program is valid or not.
+For the analysis of texts the "sliding Windows" technique can be used. The window is applied to a text area and the words are counted. The same is used for program code.
+![Word Counting](http://fs5.directupload.net/images/180528/lfpa2tbi.png)
 
-In this context, I assume that sequential embedding refers to the continuous and sequential manipulation of functional sequences. The methods that receive new and more data during processing, which still affect their result at runtime.
+The selected data can be seen as a projection of a vector space. From this vector space results the context and possible program sequences. The field that has been selected will be surrounded by matching operations or code characters and can be used to compile possible functioning programs.
 
 
 ### references:
@@ -18,3 +20,5 @@ In this context, I assume that sequential embedding refers to the continuous and
 [An Intuitive Understanding of Word ](https://www.analyticsvidhya.com/blog/2017/06/word-embeddings-count-word2veec/)
 
 [Semantic Frame Identification with Distributed Word Representations](https://www.aclweb.org/anthology/P/P14/P14-1136.xhtml)
+
+[word-embeddings-in-python](https://www.datascience.com/resources/notebooks/word-embeddings-in-python)
