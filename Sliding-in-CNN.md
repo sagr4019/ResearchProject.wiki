@@ -6,3 +6,4 @@ Convolutional neural networks  uses a special kernel for image recognition. The 
 
 ![Sliding Movment](http://fs1.directupload.net/images/180528/m5djvfwd.png)
 
+![CNN Technic](http://fs5.directupload.net/images/180528/cne8tfhq.png)
