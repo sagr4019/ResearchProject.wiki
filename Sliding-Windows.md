@@ -1,6 +1,4 @@
 
-
-### Sliding Window
 ***
 
 The Sliding Window describes the area to be analyzed in a neural network and is therefore very flexible. Sliding Windows discribe pieces, which be taken out of (for e.g.) an original picture. Each piece will break down into smaller pieces. The smallest part of the piece is easier to analize in the end.
