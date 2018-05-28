@@ -10,6 +10,9 @@ For the analysis of texts the "sliding Windows" technique can be used. The windo
 sentences in that area:
 i like dogs; i like pizza; i like cars
 
+![Programdetails](http://fs5.directupload.net/images/180528/v4xtx3ut.png)
+
+
 The selected data can be seen as a projection of a vector space. From this vector space results the context and possible program sequences. The field that has been selected will be surrounded by matching operations or code characters and can be used to compile possible functioning programs.
 
 
