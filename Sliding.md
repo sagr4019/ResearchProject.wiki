@@ -10,7 +10,7 @@ Often there are three subpictures (red, green and blue channel) of the original 
 
 ### Sliding-Windows
 ***
-The Sliding-Window is that area which is overlayed by the kernel.
+The Sliding-Window is that area which is overlayed by the kernel. Sliding windows play an integral role in object classification, as they allow to localize exactly “where” in an image an object resides.
 
 ### References:
 ***
