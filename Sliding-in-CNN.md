@@ -11,4 +11,4 @@ Convolutional neural networks  uses a special kernel for image recognition. The 
 
 ### Sliding-Windows
 ***
-The Sliding-Windows is that area which is overlayed by the kernel.
+The Sliding-Window is that area which is overlayed by the kernel.
