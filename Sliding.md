@@ -10,8 +10,11 @@ Often there are three subpictures (red, green and blue channel) of the original 
 
 ### Sliding-Windows
 ***
-The Sliding-Window is that area which is overlayed by the kernel. Sliding windows play an integral role in object classification, as they allow to localize exactly “where” in an image an object resides.
+Sliding windows play an integral role in object classification, as they allow to localize exactly “where” in an image an object resides. A sliding window is rectangular region of fixed width and height that “slides” across the images. 
+The specified kernel overlays the "sliding window" and helps with object recognition.
 
 ### References:
 ***
 [Convolution implementation of sliding window](https://www.safaribooksonline.com/library/view/deep-learning-for/9781788295628/e1f0c48f-e9bd-4972-b31c-a3d87a462e73.xhtml)
+
+[What is a sliding window?](https://www.pyimagesearch.com/2015/03/23/sliding-windows-for-object-detection-with-python-and-opencv/)
