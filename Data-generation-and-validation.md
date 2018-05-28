@@ -7,6 +7,6 @@ We introduced a function isValidCode to validate the generated programs. Basical
 
 After that it splits the text by linebreaks into lines. Then each line is processed by iterating all possible names of variables, which could be used in the program (v1, v2, v3, v4). If we find an assignment with this variable we are currently looking for (v1 = ...), then we append the name of the variable to an array that we have created at the beginning of the function. Furthermore we need to check the right side of the assignment to ensure, that the variable isn't declared to itself (v1 = v1) and if this is the case, the program isn't valid.
 
-At last we iterate all variables and check if it appears in a general sense in the line. An use case would be the usage within a while loop such as "while (v1 < v2). If one of those two variables is used without being in the array we've created at the beginning, then it isn't assigned and the program is invalid.
+At last we iterate all variables and check if it appears in a general sense in the line. An use case would be the usage within a while loop such as "while (v1 < v2)". If one of those two variables is used without being in the array we've created at the beginning, then it isn't assigned and the program is invalid.
 
 We store valid and invalid programs in subdirs at [here](https://github.com/sagr4019/ResearchProject/tree/master/Examples/TensorFlow/data_generation/data).
