@@ -16,3 +16,5 @@ In this context, I assume that sequential embedding refers to the continuous and
 [Word Embedding](https://machinelearningmastery.com/use-word-embedding-layers-deep-learning-keras/)
 
 [An Intuitive Understanding of Word ](https://www.analyticsvidhya.com/blog/2017/06/word-embeddings-count-word2veec/)
+
+[Semantic Frame Identification with Distributed Word Representations](https://www.aclweb.org/anthology/P/P14/P14-1136.xhtml)
