@@ -7,6 +7,9 @@ One approach to representing programming code and programs is "sequential embedd
 For the analysis of texts the "sliding Windows" technique can be used. The window is applied to a text area and the words are counted. The same is used for program code.
 ![Word Counting](http://fs5.directupload.net/images/180528/lfpa2tbi.png)
 
+sentences in that area:
+i like dogs; i like pizza; i like cars
+
 The selected data can be seen as a projection of a vector space. From this vector space results the context and possible program sequences. The field that has been selected will be surrounded by matching operations or code characters and can be used to compile possible functioning programs.
 
 
