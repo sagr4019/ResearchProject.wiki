@@ -1,7 +1,7 @@
 ### Sliding
 ***
 
-Convolutional neural networks  uses a special kernel for image recognition. The kernel moves over the structure. The structure consists of the pixel values ​​of the image which will be recognized. That kind of movment is called "sliding". 
+[Convolutional neural networks](https://github.com/sagr4019/ResearchProject/wiki/Convolutional-neural-network)  uses a [special kernel](https://github.com/sagr4019/ResearchProject/wiki/Convolutional-kernel) for image recognition. The kernel moves over the structure. The structure consists of the pixel values ​​of the image which will be recognized. That kind of movment is called "sliding". 
 
 Often there are three subpictures (red, green and blue channel) of the original picture. For every channel a different kernel is used.
 
