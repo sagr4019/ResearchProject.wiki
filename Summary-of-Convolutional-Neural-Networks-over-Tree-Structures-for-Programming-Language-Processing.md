@@ -22,7 +22,7 @@ real-valued vector so that the unknown features of the symbols are captured.
 The vector representations are learned by a coding criterion in our previous work (Peng et al. 2015).
 Then they designed a set of subtree feature detectors, called the tree-based convolution kernel, sliding over the entire
 AST to extract structural information of a program. For the next step they implement a dynamic pooling to gather details over different parts of the tree.
-After that they added a hidden layer and an output layer. For the output layer they used [softmax](https://en.wikipedia.org/wiki/Softmax_function) [another reference](http://cs231n.github.io/neural-networks-case-study/).
+After that they added a hidden layer and an output layer. For the output layer they used [softmax](https://en.wikipedia.org/wiki/Softmax_function) ([another reference](http://cs231n.github.io/neural-networks-case-study/)).
 
 
 Vector representations, sometimes known as embeddings, can capture underlying meanings of discrete symbols, like
