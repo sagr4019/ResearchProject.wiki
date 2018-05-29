@@ -1,7 +1,11 @@
 # Data generation and validation
 
 ## Data generation
-
+To generate the data that are described in the paper: ..... , we started to write a short Python script. 
+We define a class “ProgramGen” which will be called in our main method to generate a fixed number of programs. 
+In the class constructor we specify a set of data which describes our language parameters. 
+Next, we implement three string templates for representing the syntax and two additional helpers. 
+With the method “createRndProgram” we return a list of valid and invalid programs. The nr and size of generated programs can be adjusted in the function parameters. 
 ## Data validation
 We introduced a function isValidCode to validate the generated programs. Basically we pass the entire program code as a string into this function. At first the function creates an empty array, which allows us to keep a record for all variables that has been assigned. 
 
