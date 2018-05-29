@@ -1,7 +1,7 @@
 # Data generation and validation
 
 ## Data generation
-To generate the data that are described in the paper: ..... , we started to write a short Python script. 
+To generate the data that are described in the paper: “LEARNING A STATIC ANALYZER: A CASE STUDY ON A TOY LANGUAGE” , we started to write a short Python script. 
 We define a class “ProgramGen” which will be called in our main method to generate a fixed number of programs. 
 In the class constructor we specify a set of data which describes our language parameters. 
 Next, we implement three string templates for representing the syntax and two additional helpers. 
