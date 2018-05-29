@@ -10,7 +10,9 @@ In their model, program vector representations are learned by the coding criteri
 
 ### Programming language 
 ***
-They use C Code for their experiments.
+
+The dataset consists of C Code.
+
 
 ### How it works?
 ***
