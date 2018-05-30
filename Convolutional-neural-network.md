@@ -1,12 +1,10 @@
 # Convolutional neural network
 
 ## General
-A convolutional neural network consists convolutional, pooling and fully connected layers. They are used for example to classify images. Their advantage over regular neural networks is that they scale better with an increase in size of the input data. This is done by making certain assumptions over the input data. Neurons in convolutional networks are arranged in three dimensions, layers are defined in width, height and depth. If the networks takes an image of 32 x 32 pixels with three color channels the size of the input layer would be 32 x 32 x 3.
-
-![](http://cs231n.github.io/assets/cnn/cnn.jpeg)
+A convolutional neural network consists convolutional, pooling and fully connected layers. They are used for example to classify images. Their advantage over regular neural networks is that they scale better with an increase in size of the input data. This is done by making certain assumptions over the input data.
 
 ## Convolutional layer
-Neurons of a convolutional layer only connect to a small number of neurons of the preceding layer. The amount is determined by a hyperparameter called receptive field. This done to reduce the computational load when dealing with high dimensional data such as images, while exploiting the fact information gain from closer located data elements is higher. A filter is applied on each receptive field, by using a convolutional kernel.
+In a convolutional layer the activity or output of neuron is calculated by applying a [convolutional kernel](https://github.com/sagr4019/ResearchProject/wiki/Convolutional-kernel) to the corresponding input. The result of the kernel is the output the neuron.
 
 ## Pooling layer
 Pooling layers are used to reduce the size of the data, by scaling it down. This leads to a reduction in computational load.
