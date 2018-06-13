@@ -1,4 +1,4 @@
-# This content gets copy pasted into the Syntax Errors article after it has been created.
+This content gets copy pasted into the Syntax Errors article after it has been created.
 
 ## References
 ### [DeepFix: Fixing Common C Language Errors by Deep Learning](https://aaai.org/ocs/index.php/AAAI/AAAI17/paper/view/14603/13921)
