@@ -17,6 +17,10 @@ For word embedding two popular examples are Word2Vec and GloVe for learning meth
 ### references:
 
 ***
+
+[Hironsan Github](https://github.com/Hironsan/awesome-embedding-models)
+
+
 [Sequences of Embedded Intervals](https://www.researchgate.net/publication/225245149_Computing_on_Sequences_of_Embedded_Intervals)
 
 [Word Embedding](https://machinelearningmastery.com/use-word-embedding-layers-deep-learning-keras/)
