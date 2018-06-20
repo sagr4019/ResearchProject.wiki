@@ -2,18 +2,16 @@
 
 ***
 
-One approach to representing programming code and programs is "sequential embedding". In neural networks, data are realized in vectors or matrices. Program code is therefore stored as a "string" in a matrix. In order not to reserve the memory unnecessarily, it is attempted to select the vector / template size such that each field is filled with parts of program code.
+One approach to representing programming code and programs is "sequential embedding". In neural networks, data are realized in vectors or matrices. Program code is therefore stored as a matrix. These representations were sparse because the vocabularies were vast and a given word or document would be represented by a large vector comprised mostly of zero values. In order not to reserve the memory unnecessarily, it is attempted to select the vector / template size such that each field is filled with parts of program code.
 
-For the analysis of texts the "sliding Windows" technique can be used. The window is applied to a text area and the words are counted. The same is used for program code.
-![Word Counting](http://fs5.directupload.net/images/180528/lfpa2tbi.png)
+In an embedding, words or program-code are represented by vectors where a vector represents the projection of the word/code into a vector space.
 
-sentences in that area:
-i like dogs; i like pizza; i like cars
+The position of a element of the vector within the vector space is learned from text\codelines and is based on the source that surround the word or code when it is used.
 
-![Programdetails](http://fs5.directupload.net/images/180528/v4xtx3ut.png)
+So the embedding is the position of that teached word or code in his vector space.
+For word embedding two popular examples are Word2Vec and GloVe for learning methods.
 
 
-The field that has been selected will be surrounded by matching operations or code characters and can be used to compile possible valid programs.
 
 
 ### references:
