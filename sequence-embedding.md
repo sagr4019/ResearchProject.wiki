@@ -11,7 +11,11 @@ The position of a element of the vector within the vector space is learned from 
 So the embedding is the position of that teached word or code in his vector space.
 For word embedding two popular examples are Word2Vec and GloVe for learning methods. For programcode is python2Vec a popular embedding methode.
 
+### steps for code embedding
+1. First classify the programs. Maybe a good choise is valid or not valid. So the output of an analyzed program can be 1 or 0.
+2. Next step is to integer encode each document. This means that as input the Embedding layer will have codelines of integers. 
 
+***
 
 
 ### references:
