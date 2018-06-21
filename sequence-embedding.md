@@ -12,12 +12,15 @@ So the embedding is the position of that teached word or code in his vector spac
 For word embedding two popular examples are Word2Vec and GloVe for learning methods. For programcode is python2Vec a popular embedding methode.
 
 ### steps for code embedding
+***
 First step for code embedding is to classify the input data with the result you wish to have. Maybe, the code is "valid" or "not valid". If the labels created define the ouput in boolean. So the result of a "valid" program is 1. 
 The most development environments provide a function that called "One-Hot"-function that creates a hash of each word as an efficient integer encoding. The problem for this function is, that collisions are possible, especially for working with a very large dataset. Depends on the development environments it is important to pad all input sequences to have the same length.
 
+
+### One-Hot Encoding
+
 ***
-
-
+A big problem is that machine learning algorithms cant analyze categorical data directly. A convertion is needed to numbers and vectors.
 ### references:
 
 ***
