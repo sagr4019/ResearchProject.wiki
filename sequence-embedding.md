@@ -9,7 +9,7 @@ In an embedding, words or program-code are represented by vectors where a vector
 The position of a element of the vector within the vector space is learned from text\codelines and is based on the source that surround the word or code when it is used.
 
 So the embedding is the position of that teached word or code in his vector space.
-For word embedding two popular examples are Word2Vec and GloVe for learning methods. For programcode is python2Vec a popular embedding methode.
+For word embedding two popular examples are Word2Vec and GloVe for learning methods. For programcode is [python2Vec](https://machinelearningmastery.com/how-to-one-hot-encode-sequence-data-in-python/) a popular embedding methode.
 
 ### steps for code embedding
 ***
