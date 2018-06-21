@@ -24,6 +24,8 @@ The most development environments provide a function that called "One-Hot"-funct
 
 [Hironsan Github](https://github.com/Hironsan/awesome-embedding-models)
 
+[machinelearningmastery](https://machinelearningmastery.com/how-to-one-hot-encode-sequence-data-in-python/)
+
 
 [Sequences of Embedded Intervals](https://www.researchgate.net/publication/225245149_Computing_on_Sequences_of_Embedded_Intervals)
 
