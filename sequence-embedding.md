@@ -2,25 +2,25 @@
 
 ***
 
-One approach to representing programming code and programs is "sequential embedding". In neural networks, data are realized in vectors or matrices. Program code is therefore stored as a matrix. These representations were sparse because the vocabularies were vast and a given word or document would be represented by a large vector comprised mostly of zero values. In order not to reserve the memory unnecessarily, it is attempted to select the vector / template size such that each field is filled with parts of program code.
+One approach to representing programs and program-codes is "sequential embedding". In neural networks, data are realized in vectors or matrices. Program-codes are therefore stored as a matrix. These representations were spread because the vocabularies were enormous. So one word or a document would be represented by a large vector comprised mostly of zero values. In order not to reserve the memory unnecessarily, it is attempted to select the vector / template size such that each field is filled with parts of program code.
 
-In an embedding, words or program-code are represented by vectors where a vector represents the projection of the word/code into a vector space.
+In an embedding, words or program-codes are represented by vectors where a vector represents the projection of the word/code into a vector space.
 
-The position of a element of the vector within the vector space is learned from text\codelines and is based on the source that surround the word or code when it is used.
+The position of an element of the vector within the vector space is learned from text\codelines and is based on the source that surround the word or code when it's used.
 
-So the embedding is the position of that teached word or code in his vector space.
+So the embedding is the position of the word/code that has been teached in his vector space.
 For word embedding two popular examples are Word2Vec and GloVe for learning methods. For python programcode is [python2Vec](https://machinelearningmastery.com/how-to-one-hot-encode-sequence-data-in-python/) a popular embedding methode.
 
 ### steps for code embedding
 ***
-First step for code embedding is to classify the input data with the result you wish to have. Maybe, the code is "valid" or "not valid". If the labels created define the ouput in boolean. So the result of a "valid" program is 1. 
+First step for code embedding is to classify the input data with the result you wish to have. Maybe, the code is "valid" or "not valid". If the labels created define the output in boolean. So the result of a "valid" program is 1. 
 The most development environments provide a function that called "One-Hot"-function that creates a hash of each word as an efficient integer encoding. The problem for this function is, that collisions are possible, especially for working with a very large dataset. Depends on the development environments it is important to pad all input sequences to have the same length.
 
 
 ### One-Hot Encoding
 
 ***
-A big problem is that machine learning algorithms cant analyze categorical data directly. A convertion is needed to numbers and vectors. For One Hot is not really a embedding function. It only classifiys the data and represent it to vectors. Lets have an example:
+A big problem is that machines learn algorithms can't analyze categorical data directly. A convertion is needed to numbers and vectors. For `One Hot´ is not really a embedding function. It only classifiys the data and represent it to vectors. Lets have an example:
 ```
 ╔════════════╦═════════════════╦═════════╗ 
 ║ Variable   ║ Categoricalvalue║ Class   ║
@@ -32,7 +32,7 @@ A big problem is that machine learning algorithms cant analyze categorical data 
 ║ v3         ╬      5          ║ var     ║
 ╚════════════╩═════════════════╩═════════╝
 ```
-After that classification, it represent the variables as kind of an vector.
+After that classification, it represents the variables as kind of an vector.
 
 1. "v1" = [1 0 0 0 0]  
 1. "+"  = [0 1 0 0 0]  
@@ -48,7 +48,7 @@ red   = [1 0 0]
 green = [0 1 0]
 blue  = [0 0 1]
 
-Each variable has its own vector to represent it.
+Each variable has its own vector to represent.
 ### references:
 
 ***
