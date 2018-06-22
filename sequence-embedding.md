@@ -34,11 +34,11 @@ A big problem is that machine learning algorithms cant analyze categorical data 
 ```
 After that classification, it represent the variables as kind of an vector.
 
-"v1" = [1 0 0 0 0]
-"+"  = [0 1 0 0 0]
-"v2" = [0 0 1 0 0]
-"="  = [0 0 0 1 0]
-"v3" = [0 0 0 0 1]
+"v1" = [1 0 0 0 0]  
+"+"  = [0 1 0 0 0]  
+"v2" = [0 0 1 0 0]  
+"="  = [0 0 0 1 0]  
+"v3" = [0 0 0 0 1]  
 
 Or an other example:
 
