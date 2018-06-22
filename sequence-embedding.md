@@ -20,7 +20,35 @@ The most development environments provide a function that called "One-Hot"-funct
 ### One-Hot Encoding
 
 ***
-A big problem is that machine learning algorithms cant analyze categorical data directly. A convertion is needed to numbers and vectors.
+A big problem is that machine learning algorithms cant analyze categorical data directly. A convertion is needed to numbers and vectors. For One Hot is not really a embedding function. It only classifiys the data and represent it to vectors. Lets have an example:
+
+╔════════════╦═════════════════╦═════════╗ 
+║ Variable   ║ Categoricalvalue║ Class   ║
+╠════════════╬═════════════════╣════════ ║ 
+║ v1         ╬      1          ║ var     ║
+║ +          ╬      2          ║ operator║
+║ v2         ╬      3          ║ var     ║
+║ =          ╬      4          ║ operator║
+║ v3         ╬      5          ║ var     ║
+╚════════════╩═════════════════╩═════════╝
+
+After that classification, it represent the variables as kind of an vector.
+
+v1 = [1 0 0 0 0]
++  = [0 1 0 0 0]
+v2 = [0 0 1 0 0]
+=  = [0 0 0 1 0]
+v3 = [0 0 0 0 1]
+
+Or an other example:
+
+In the RGB color, there are 3 categories and therefore 3 binary variables are needed. A “1” value is placed in the binary variable for the color and “0” values for the other colors.
+
+red   = [1 0 0]
+green = [0 1 0]
+blue  = [0 0 1]
+
+Each variable has its own vector to represent it.
 ### references:
 
 ***
