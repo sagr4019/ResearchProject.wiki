@@ -49,6 +49,32 @@ green = [0 1 0]
 blue  = [0 0 1]
 
 Each variable has its own vector to represent.
+
+### Word2Vec:
+
+***
+
+For word and code embedding it is used a famous related model called "Word2Vec". "Word2vec" is a particularly computationally-efficient predictive model for learning word embeddings from raw text.
+Often its a two-layer neural network that processes text or code. Its input is a text or code structure and it outputs a set of vectors: feature vectors for words/codes. It was produce in 2013 by Googles team.
+Every word out of one text source is represents one unique vector. 
+Each unique vector, in that case a word that has been givin a spesific vector only responds to that setting. Every other vector does not correspond. For e.g. 
+
+"There is a boy and a girl in the garden."
+
+[      1       0        0       0        0       0 ]  
+
+    girl      boy      garden  there     is     a  
+
+[      0       1        0       0        0       0 ]  
+
+    girl      boy      garden  there     is     a  
+
+In one article there are several vectors/words. If you analyse each vector there is a frequency of repetitiv vecors. The result is a weithing.
+For the next step labeling is necessary to weithening the vectors for more detials.
+Labeling represents an abstract `meaning` of a word, for e.g. masculinity or femininaty.
+With this examination the realtionship are put together within the neural networks.
+
+
 ### references:
 
 ***
