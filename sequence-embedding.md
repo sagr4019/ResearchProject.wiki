@@ -21,7 +21,7 @@ The most development environments provide a function that called "One-Hot"-funct
 
 ***
 A big problem is that machine learning algorithms cant analyze categorical data directly. A convertion is needed to numbers and vectors. For One Hot is not really a embedding function. It only classifiys the data and represent it to vectors. Lets have an example:
-
+```
 ╔════════════╦═════════════════╦═════════╗ 
 ║ Variable   ║ Categoricalvalue║ Class   ║
 ╠════════════╬═════════════════╣════════ ║ 
@@ -31,7 +31,7 @@ A big problem is that machine learning algorithms cant analyze categorical data 
 ║ =          ╬      4          ║ operator║
 ║ v3         ╬      5          ║ var     ║
 ╚════════════╩═════════════════╩═════════╝
-
+```
 After that classification, it represent the variables as kind of an vector.
 
 "v1" = [1 0 0 0 0]
