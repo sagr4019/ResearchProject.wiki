@@ -69,7 +69,7 @@ Each unique vector, in that case a word that has been givin a spesific vector on
 
 In one article there are several vectors/words. If you analyse each vector there is a frequency of repetitiv vecors. The result is a weithing.
 For the next step labeling is necessary to weithening the vectors for more detials.
-Labeling represents an abstract `meaning` of a word, for e.g. masculinity or femininaty.
+Labeling represents an abstract "meaning" of a word, for e.g. masculinity or femininaty.
 With this examination the realtionship are put together within the neural networks.
 
 
