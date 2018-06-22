@@ -63,11 +63,11 @@ Each unique vector, in that case a word that has been givin a spesific vector on
 
 [      **1**       0        0       0        0       0 ]  
 
-    **girl**      boy      garden  there     is     a  
+    **girl      boy      garden  there     is     a  
 
-[      0      ** 1 **       0       0        0       0 ]  
+[      0      **1       0       0        0       0 ]  
 
-    girl     ** boy**      garden  there     is     a  
+    girl     **boy      garden  there     is     a  
 
 In one article there are several vectors/words. If you analyse each vector there is a frequency of repetitiv vecors. The result is a weithing.
 For the next step labeling is necessary to weithening the vectors for more detials.
