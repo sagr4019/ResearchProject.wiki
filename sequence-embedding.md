@@ -52,7 +52,7 @@ Each variable has its own vector to represent.
 ### references:
 
 ***
-
+[One Hot Encoding](https://machinelearningmastery.com/why-one-hot-encode-data-in-machine-learning/)
 [Hironsan Github](https://github.com/Hironsan/awesome-embedding-models)
 
 [machinelearningmastery](https://machinelearningmastery.com/how-to-one-hot-encode-sequence-data-in-python/)
