@@ -1,7 +1,7 @@
 The loss value in keras is a scalar value that we attempt to minimize during our training of the model. The lower the loss, the closer our predictions are to the true labels. Usually it is calculated by mean squared error or whatever the loss has been set in the code. 
 Once an epoch ends, Keras tries to reach an optimal loss value. Thus the goal is the that smaller is better. So after each epoch the loss value should decrease.
 
-An simple example to compute the mean squared error is given below. The values are 8, 7,
+An simple example to compute the mean squared error is given below.
 
 ![step1](https://www.frustfrei-lernen.de/images/mathematik/varianz-berechnen-beispiel-1-1.jpg)
 ![step2](https://www.frustfrei-lernen.de/images/mathematik/varianz-berechnen-beispiel-1-2.jpg)
