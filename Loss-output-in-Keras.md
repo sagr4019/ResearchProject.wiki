@@ -6,8 +6,8 @@ An simple example to compute the mean squared error is given below.
 ![step1](https://www.frustfrei-lernen.de/images/mathematik/varianz-berechnen-beispiel-1-1.jpg)
 ![step2](https://www.frustfrei-lernen.de/images/mathematik/varianz-berechnen-beispiel-1-2.jpg)
 
-In the first step we compute the sum of the values whose mean square error we want to calculate: 8 + 7 + 9 + 10 + 6. The result gets divided by the number of values, which is 5.
+In the first step we compute the sum of the values whose mean square error we want to calculate: `8 + 7 + 9 + 10 + 6`. The result gets divided by the number of values, which is `5`.
 
-In the second step (s2) we subtract the result of the first step from each value and take it to the power of 2. The sum is divived by the number of values. Finally we computed the mean square error, which is the standard loss in Keras.
+In the second step we subtract the result of the first step from each value and take it to the power of 2. The sum is divived by the number of values. Finally we computed the mean square error, which is the standard loss in Keras.
 
 For the sake of completeness it is defined in https://github.com/keras-team/keras/blob/master/keras/metrics.py and https://github.com/keras-team/keras/blob/master/keras/losses.py.
