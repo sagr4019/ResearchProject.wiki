@@ -9,4 +9,8 @@ In the first step we compute the sum of the values whose mean square error we wa
 
 In the second step we subtract the result of the first step from each value and take it to the power of 2. The sum is divived by the number of values. Finally we computed the mean square error, which is the standard loss in Keras.
 
+In short, the "**loss**" output value is the summation of the errors made for each example in training or validation sets.  
+The "**accuracy**" output value will be calculated after learning has been finished. After learning, the validation data will be fed into the model and the number of mistakes the model makes will be kept. Then the percentage of misclassification is calculated.
+
 For the sake of completeness it is defined in https://github.com/keras-team/keras/blob/master/keras/metrics.py and https://github.com/keras-team/keras/blob/master/keras/losses.py.
+
