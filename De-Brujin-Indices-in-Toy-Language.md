@@ -23,7 +23,7 @@ The relative distance to a declaration is calculated by subtracting the position
 If a variable is used without beeing declared then its relative position is assumed to be zero.
 
 # Concept
-To avoid confusion between the use of variables and integers, all integers in the code will be replaced by the symbol `INT`. This is possible, since the actual integers are not needed to determine whether a variable is assigned or not. Any variable is by its relative distance.
+To avoid confusion between the use of variables and integers, all integers in the code will be replaced by the symbol `INT`. This is possible, since the actual integers are not needed to determine whether a variable is assigned or not. Any variable is replaced by its relative distance.
 
 # Example
 Original:
