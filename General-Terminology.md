@@ -26,7 +26,8 @@ The "**accuracy**" output value will be calculated after learning has been finis
 The term "accuracy" is an expression, to let the [training file](https://github.com/keras-team/keras/blob/d8b226f26b35348d934edb1213061993e7e5a1fa/keras/engine/training.py#L651) decide which metric should be used (**binary accuracy**, **categorial accuracy** or **sparse categorial accuracy**). This decision is based on certain parameters like the output shape and the loss functions.
 
 
-The metric **categorical_accuracy** is a function to judge the performance of the model on a [given algorithm](https://github.com/sagr4019/ResearchProject/wiki/Keras-accuracy-(metrics)#categorical-accuracy). 
+The metric **categorical_accuracy** is a method to compare the index of the maximal true value with the index of the maximal predicted value. In other words "how often predictions have maximum in the same spot as true values".
+(https://github.com/sagr4019/ResearchProject/wiki/Keras-accuracy-(metrics)#categorical-accuracy). 
 
 ***
 
