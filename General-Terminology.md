@@ -23,11 +23,11 @@ For the sake of completeness it is defined in https://github.com/keras-team/kera
 The "**accuracy**" output value will be calculated after learning has been finished. After learning, the validation data will be fed into the model and the number of mistakes the model makes will be kept. Then the percentage of misclassification is calculated.
 
 ### Difference between accuracy and categorical_accuracy
-The term "accuracy" is an expression, to let the [training file](https://github.com/keras-team/keras/blob/d8b226f26b35348d934edb1213061993e7e5a1fa/keras/engine/training.py#L651) decide which metric should be used (**binary accuracy**, **categorial accuracy** or **sparse categorial accuracy**). This decision is based on certain parameters like the output shape and the loss functions.
+The term "accuracy" is an expression, to let the [training file](https://github.com/keras-team/keras/blob/d8b226f26b35348d934edb1213061993e7e5a1fa/keras/engine/training.py#L651) decide which metric should be used (**binary accuracy**, **categorial accuracy** or **sparse categorial accuracy**). This decision is based on certain parameters like the output shape (the shape of the tensor that is produced by the layer and that will be the input of the next layer) and the loss functions.
 
 
-The metric **categorical_accuracy** is a method to compare the index of the maximal true value with the index of the maximal predicted value. In other words "how often predictions have maximum in the same spot as true values".
-(https://github.com/sagr4019/ResearchProject/wiki/Keras-accuracy-(metrics)#categorical-accuracy). 
+The metric **categorical_accuracy** is a method to compare the index of the maximal true value with the index of the maximal predicted value. In other words "how often predictions have maximum in the same spot as true values"
+(See https://github.com/sagr4019/ResearchProject/wiki/Keras-accuracy-(metrics)#categorical-accuracy). 
 
 ***
 
