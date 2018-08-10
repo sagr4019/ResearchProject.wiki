@@ -1,8 +1,4 @@
-# General Programming Language Terminology
-
-***
-
-## De Bruijn indices
+# De Bruijn indices
 
 De Bruijn indices describe a uniform method to abstract names of variables.
 The variable names are replaced by numbers. The numbers are composed of the distance between the declaration and the occurrence of a variable.
