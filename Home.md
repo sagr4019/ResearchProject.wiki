@@ -2,6 +2,8 @@
 
 [General Terminology](../wiki/general-terminology)
 
+[General Programming Language Terminology](../wiki/General-Programming-Language-Terminology)
+
 
 ## Neural Networks
 
