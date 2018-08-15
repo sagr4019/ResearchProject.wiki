@@ -40,7 +40,7 @@ The innovation in LSTM Networks is that gate C declares the "Memory" of network 
 ![LSTM Step-by-Step](http://fs1.directupload.net/images/180815/txlito3s.jpg)
 _CNN Long Short-Term Memory Networks by Jason Brownlee on August 21, 2017 in Long Short-Term Memory Networks_
 
-At last the LSTM cell calculates the outputs. The outputs belong to cell state C(t) and is a filtered state. The current hidden state H(t) is a calculation of Tanh and C(t) cell state. Then its going to be multiplicated element-wisely with our output of gate O.
+At last the LSTM cell calculates the outputs. The outputs belong to cell state C(t) and is a filtered state. The current hidden state H(t) is a calculation of Tanh and C(t) cell state. Then its going to be multiplicated with our output of gate O element-wisely.
 
 ## Sources
 * [DeepNLP — LSTM (Long Short Term Memory) Networks with Math](https://medium.com/deep-math-machine-learning-ai/chapter-10-1-deepnlp-lstm-long-short-term-memory-networks-with-math-21477f8e4235)
