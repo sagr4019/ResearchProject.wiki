@@ -38,7 +38,7 @@ The gates first take the input vector U and previous hidden state W then link th
 
 The novelty in the LSTM Network is that C is the "Memory" oft the network and can store states. Ct is then the c state at every time step.
 
-![LSTM Step-by-Step](http://fs1.directupload.net/images/180815/temp/txlito3s.jpg)
+![LSTM Step-by-Step](http://fs1.directupload.net/images/180815/txlito3s.jpg)
 _CNN Long Short-Term Memory Networks by Jason Brownlee on August 21, 2017 in Long Short-Term Memory Networks_
 
 In the last step of the the LSTM cell it has to calculate the outputs. The outputs belong to the cell state Ct and is a filtered state. The current hidden state Ht is a calculation of Tanh and the Ct cell state. That will be element wise multiplicated with our output gate O.
