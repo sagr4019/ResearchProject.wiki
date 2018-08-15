@@ -36,7 +36,7 @@ So in this picture you can guess that the gates are single layered neural networ
  First the gates take the input vector U and the previous hidden state W
 The gates first take the input vector U and previous hidden state W then link them. After this they apply the activation function. The outputs of the gate are vectors. Sigmoid generate values between 0 and 1 and tanh between -1 and 1. So there is generated four vectors for the goals every time step.
 
-The novelty in the LSTM Network is that C is the "Memory" oft the network and can store states. Ct is then the c state at every time step
+The novelty in the LSTM Network is that C is the "Memory" oft the network and can store states. Ct is then the c state at every time step.
 
 ![LSTM Step-by-Step](http://fs1.directupload.net/images/180815/ce54kwo2.jpg)
 _CNN Long Short-Term Memory Networks by Jason Brownlee on August 21, 2017 in Long Short-Term Memory Networks_
