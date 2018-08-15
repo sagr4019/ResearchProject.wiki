@@ -12,6 +12,13 @@ LSTM networks contain LSTM layers, which consist of LSTM cells. LSTM cells recei
 * Convolutional LSTM
 * Gated Recurrent Unit (Simplified LSTM layers)
 
+## Convolutional LSTM
+In a CNN LSTM a filter kernel is used for the convolution of the function values ​​or vectors. Like the implementation of the standard convolutional network, the filter kernel is multiplied by the input values ​​to manipulate the input value. It can be determined via the filter kernel, whether the new input value is a maximum, average or a minimum input value.
+
+## Other Variants of the LSTM
+![LSTM ](http://fs1.directupload.net/images/180815/d3mn7hb8.png)
+Source: CNN Long Short-Term Memory Networks by Jason Brownlee on August 21, 2017 in Long Short-Term Memory Networks
+
 ## Sources
 * [DeepNLP — LSTM (Long Short Term Memory) Networks with Math](https://medium.com/deep-math-machine-learning-ai/chapter-10-1-deepnlp-lstm-long-short-term-memory-networks-with-math-21477f8e4235)
 * [Understanding LSTM Networks](http://colah.github.io/posts/2015-08-Understanding-LSTMs/)
