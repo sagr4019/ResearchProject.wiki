@@ -19,10 +19,6 @@ In a CNN LSTM a filter kernel is used for the convolution of the function values
 
 The input of every time step are X the current input, H is the previous hidden state and C are the previous memory state.
 So the output from the LSTM cell are H and C but then it change to the current state.
-
-
-![LSTM ](http://fs1.directupload.net/images/180815/d3mn7hb8.png)
-
 In a LSTM cell are the following components:
 
 * Forget Gate “f” ( a neural network with sigmoid)
@@ -33,6 +29,12 @@ In a LSTM cell are the following components:
 * Memory state “C” ( a vector)
 * and time step "t"
 
+So in this picture you can guess that the gates are single layered neural networks with the Sigmoid activation function. Only the candidate layer uses as activation function the tanh function.
+
+![LSTM ](http://fs1.directupload.net/images/180815/d3mn7hb8.png)
+
+ First the gates take the input vector U and the previous hidden state W
+The gates first take the input vector U and previous hidden state W then link them. After this they apply the activation function.
 
 ![LSTM Step-by-Step](http://fs1.directupload.net/images/180815/ce54kwo2.jpg)
 _CNN Long Short-Term Memory Networks by Jason Brownlee on August 21, 2017 in Long Short-Term Memory Networks_
