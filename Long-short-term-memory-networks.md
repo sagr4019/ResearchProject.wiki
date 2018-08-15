@@ -13,6 +13,6 @@ LSTM networks contain LSTM layers, which consist of LSTM cells. LSTM cells recei
 * Gated Recurrent Unit (Simplified LSTM layers)
 
 ## Sources
-*[DeepNLP — LSTM (Long Short Term Memory) Networks with Math](https://medium.com/deep-math-machine-learning-ai/chapter-10-1-deepnlp-lstm-long-short-term-memory-networks-with-math-21477f8e4235)
+* [DeepNLP — LSTM (Long Short Term Memory) Networks with Math](https://medium.com/deep-math-machine-learning-ai/chapter-10-1-deepnlp-lstm-long-short-term-memory-networks-with-math-21477f8e4235)
 * [Understanding LSTM Networks](http://colah.github.io/posts/2015-08-Understanding-LSTMs/)
 * [Long short-term memory](https://en.wikipedia.org/wiki/Long_short-term_memory)
