@@ -18,7 +18,6 @@ In a CNN LSTM a filter kernel is used for the convolution of the function values
 ## Other Variants of the LSTM
 
 ![LSTM ](http://fs1.directupload.net/images/180815/d3mn7hb8.png)
-Just like RNN, we have time steps in LSTM but we have extra piece of information which is called “MEMORY” in LSTM cell for every time step.
 
 In a LSTM cell are the following components:
 
