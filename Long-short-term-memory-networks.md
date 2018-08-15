@@ -17,7 +17,7 @@ In a CNN LSTM a filter kernel is used for the convolution of the function values
 
 ## Other Variants of the LSTM
 ![LSTM ](http://fs1.directupload.net/images/180815/d3mn7hb8.png)
-Source: CNN Long Short-Term Memory Networks by Jason Brownlee on August 21, 2017 in Long Short-Term Memory Networks
+_CNN Long Short-Term Memory Networks by Jason Brownlee on August 21, 2017 in Long Short-Term Memory Networks_
 
 ## Sources
 * [DeepNLP — LSTM (Long Short Term Memory) Networks with Math](https://medium.com/deep-math-machine-learning-ai/chapter-10-1-deepnlp-lstm-long-short-term-memory-networks-with-math-21477f8e4235)
