@@ -41,6 +41,8 @@ The novelty in the LSTM Network is that C is the "Memory" oft the network and ca
 ![LSTM Step-by-Step](http://fs1.directupload.net/images/180815/ce54kwo2.jpg)
 _CNN Long Short-Term Memory Networks by Jason Brownlee on August 21, 2017 in Long Short-Term Memory Networks_
 
+In the last step of the the LSTM cell it has to calculate the outputs. The outputs belong to the cell state Ct and is a filtered state. The current hidden state Ht is a calculation of Tanh and the Ct cell state. That will be element wise multiplicated with our output gate O.
+
 ## Sources
 * [DeepNLP — LSTM (Long Short Term Memory) Networks with Math](https://medium.com/deep-math-machine-learning-ai/chapter-10-1-deepnlp-lstm-long-short-term-memory-networks-with-math-21477f8e4235)
 * [Understanding LSTM Networks](http://colah.github.io/posts/2015-08-Understanding-LSTMs/)
