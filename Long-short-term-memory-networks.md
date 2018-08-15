@@ -18,6 +18,19 @@ In a CNN LSTM a filter kernel is used for the convolution of the function values
 ## Other Variants of the LSTM
 
 ![LSTM ](http://fs1.directupload.net/images/180815/d3mn7hb8.png)
+Just like RNN, we have time steps in LSTM but we have extra piece of information which is called “MEMORY” in LSTM cell for every time step.
+
+In a LSTM cell are the following components:
+
+Forget Gate “f” ( a neural network with sigmoid)
+Candidate layer “C`"(a NN with Tanh)
+Input Gate “I” ( a NN with sigmoid )
+Output Gate “O”( a NN with sigmoid)
+Hidden state “H” ( a vector )
+Memory state “C” ( a vector)
+and time step "t"
+
+
 ![LSTM Step-by-Step](http://fs1.directupload.net/images/180815/ce54kwo2.jpg)
 _CNN Long Short-Term Memory Networks by Jason Brownlee on August 21, 2017 in Long Short-Term Memory Networks_
 
