@@ -13,7 +13,7 @@ LSTM networks contain LSTM layers, which consist of LSTM cells. LSTM cells recei
 * Gated Recurrent Unit (Simplified LSTM layers)
 
 ## Convolutional LSTM
-In a CNN LSTM a filter kernel is used for the convolution of the function values ​​or vectors ([For more details ](https://github.com/sagr4019/ResearchProject/wiki/Convolutional-kernel). Like the implementation of the standard convolutional network, the filter kernel is multiplied by the input values ​​to manipulate the input value. It can be determined via the filter kernel, whether the new input value is a maximum, average or a minimum input value. The Convolutional LSTM is mostly used to deal with picture data. See[Our wiki article](https://github.com/sagr4019/ResearchProject/wiki/Convolutional-neural-network)
+In a CNN LSTM a filter kernel is used for the convolution of the function values ​​or vectors ([For more details ](https://github.com/sagr4019/ResearchProject/wiki/Convolutional-kernel)). Like the implementation of the standard convolutional network, the filter kernel is multiplied by the input values ​​to manipulate the input value. It can be determined via the filter kernel, whether the new input value is a maximum, average or a minimum input value. The Convolutional LSTM is mostly used to deal with picture data. See [Our wiki article](https://github.com/sagr4019/ResearchProject/wiki/Convolutional-neural-network)
 
 ## Other Variants of the LSTM
 
