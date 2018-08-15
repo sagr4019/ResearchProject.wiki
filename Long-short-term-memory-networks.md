@@ -18,7 +18,7 @@ In a CNN LSTM a filter kernel is used for the convolution of the function values
 ## Other Variants of the LSTM
 
 The input of every time step are X the current input, H is the previous hidden state and C are the previous memory state.
-So the output from the LSTM cell are H and C but then it change to the current state.
+So the output from the LSTM cell H and C becomes the new current state.
 In a LSTM cell are the following components:
 
 * Forget Gate “f” ( a neural network with sigmoid)
