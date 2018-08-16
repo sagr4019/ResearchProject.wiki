@@ -1,5 +1,5 @@
 # General
-The precision, recall and F1 scores are used to evaluate cassifications.
+The precision, recall and F1 scores are used to evaluate classifications.
 
 # Precision
 The precision value corresponds to the fraction of all correct predicted elements of one class divided by all elements that where predicted for that class (also: true positives divided by true and false positives). If for example one had to classifiy pictures as ships or cars, the precision score would be all correct classified ships divided by all images classified as ship.
