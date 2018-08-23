@@ -7,7 +7,7 @@ The gradient descent method can be used to find the local minimum of a function.
 For an example: 
 * the function `f(x,y) = x^2 + y^2` with the gradient `grad f(x,y) = (2x, 2y)` and the stepwidth `a = 1` and `s = 0.5` are choosen
 * ```P0 = (20, 8) | grad f(P0) = (40, 16) | P1 = P0 - a * grad f(P0) = (20, 8) - 1 * (40, 16) = (-20, -8)```
-* ```f(P0) = f(P1) = 464 | a = s * a = 0.5 * 1 = 0.5 | grad f(P1) = -40, -16) | P2 = (-20, -8) - 0.5 * (-40, -16) = (0, 0)```
+* ```f(P0) = f(P1) = 464 | a = s * a = 0.5 * 1 = 0.5 | grad f(P1) = (-40, -16) | P2 = (-20, -8) - 0.5 * (-40, -16) = (0, 0)```
 * `P2 = (0,0)` is the minimum of the function `f`
 
 # Gradient descent in neural networks
