@@ -46,7 +46,8 @@ At last the LSTM cell calculates the outputs. The outputs belong to cell state C
 ![LSTM ](http://fs5.directupload.net/images/180828/sb5dxq2t.png)
 
 ![sigmoid](http://fs1.directupload.net/images/180828/xavmz8hn.png)
-###Element-wise multiplication
+
+### Element-wise multiplication
 ![multi](http://fs5.directupload.net/images/180828/dsmhrbui.png)
 Same like Element-wise addition
 
