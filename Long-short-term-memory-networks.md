@@ -42,6 +42,8 @@ _CNN Long Short-Term Memory Networks by Jason Brownlee on August 21, 2017 in Lon
 
 At last the LSTM cell calculates the outputs. The outputs belong to cell state C(t) and is a filtered state. The current hidden state H(t) is a calculation of Tanh and C(t) cell state. Then its going to be multiplicated with our output of gate O element-wisely.
 
+## Calculation
+
 ## Sources
 * [DeepNLP — LSTM (Long Short Term Memory) Networks with Math](https://medium.com/deep-math-machine-learning-ai/chapter-10-1-deepnlp-lstm-long-short-term-memory-networks-with-math-21477f8e4235)
 * [Understanding LSTM Networks](http://colah.github.io/posts/2015-08-Understanding-LSTMs/)
