@@ -48,6 +48,7 @@ For the calculation of the single values ​​elementary tools of mathematics a
 
 ### Gating with Sigmoid-Function
 ![sigmoid](http://fs1.directupload.net/images/180828/xavmz8hn.png)
+
 The Sigmoid-Function is a activation function often used by neural networks. For more details see [here](https://github.com/sagr4019/ResearchProject/wiki/Activation-functions).
 
 ### Element-wise multiplication
