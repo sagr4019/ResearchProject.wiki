@@ -42,12 +42,13 @@ _CNN Long Short-Term Memory Networks by Jason Brownlee on August 21, 2017 in Lon
 
 At last the LSTM cell calculates the outputs. The outputs belong to cell state C(t) and is a filtered state. The current hidden state H(t) is a calculation of Tanh and C(t) cell state. Then its going to be multiplicated with our output of gate O element-wisely.
 
-## Calculation
-![LSTM ](http://fs5.directupload.net/images/180828/sb5dxq2t.png)
+## Calculation Parts
+
+For the calculation of the single values ​​elementary tools of mathematics are used. Therefore, the individual values ​​of a vector are added or multiplied element by element.
 
 ### Gating with Sigmoid-Function
 ![sigmoid](http://fs1.directupload.net/images/180828/xavmz8hn.png)
-
+The Sigmoid-Function is a activation function often used by neural networks. For more details see here.
 ### Element-wise multiplication
 ![multi](http://fs5.directupload.net/images/180828/dsmhrbui.png)
 
