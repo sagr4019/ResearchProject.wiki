@@ -127,7 +127,7 @@ Left         42
 Kind Assign 1001
 Left         42
 Kind Var     00 //or delete
-Var         102 // ref. Vector Index 0
+Var         102 // in Identifier Vector
 Right        43
 Kind         00 //or delete
 Val          00 //or delete
