@@ -94,9 +94,13 @@ while (-158202 == Hdrw) do {
 ```
 Identifier Vector:
 [{'Identifier': 'Hdrw', 'Security': 'H'}, {'Identifier': 'hJzX', 'Security': 'H'}, {'Identifier': 'NWT', 'Security': 'H'}]
- Index H Identifier H Identifier H Identifier
-(0     1   100      1     101    1       102 )
-
+index 0
+identifier 100 
+SecClass 1
+identifier 101 
+SecClass 1
+identifier 102 
+SecClass 1
 
 
 ```
