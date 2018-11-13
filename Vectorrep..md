@@ -94,13 +94,13 @@ while (-158202 == Hdrw) do {
 ```
 Identifier Vector:
 [{'Identifier': 'Hdrw', 'Security': 'H'}, {'Identifier': 'hJzX', 'Security': 'H'}, {'Identifier': 'NWT', 'Security': 'H'}]
-index 0
+index       0
 identifier 100 
-SecClass 1
+SecClass    1
 identifier 101 
-SecClass 1
+SecClass    1
 identifier 102 
-SecClass 1
+SecClass    1
 
 
 ```
