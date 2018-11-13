@@ -3,7 +3,9 @@ Identifier - Security class map is not in an AST?
 We want to encode the AST in Vector representation. Because we already get ASTs from the Data Generation, beside that extracting tokens from ASTs seems more complex.
 Do we need one vector for one program or multiple vectors, one for every AST node? 
 
-How do we encode multiple vectors the encoding of a identifier 
+How do we encode multiple vectors the encoding of a identifier?
+
+Omit information for unimportant content or use an equal character to mark it.
 
 ```
 [{'Identifier': 'Hdrw', 'Security': 'H'}, {'Identifier': 'hJzX', 'Security': 'H'}, {'Identifier': 'NWT', 'Security': 'H'}]
@@ -102,5 +104,33 @@ SecClass    1
 identifier 102 
 SecClass    1
 
+
+
+'Kind': 'Seq',
+    'Left': {
+        'Kind': 'Assign',
+        'Left': {
+            'Kind': 'Var',
+            'Name': 'NWT'
+        },
+        'Right': {
+            'Kind': 'Null',
+            'Value': 'Null'
+        }
+
+
+Program Vector:
+
+index         1
+Kind Seq    1000
+Left         42
+Kind Assign 1001
+Left         42
+Kind Var     00 //or delete
+Var         102 // ref. Vector Index 0
+Right        43
+Kind         00 //or delete
+Val          00 //or delete
+ 
 
 ```
